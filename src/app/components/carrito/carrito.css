@@ -1,0 +1,95 @@
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  .title {
+    font-weight: bold;
+    font-size: 1.3rem;
+  }
+  .back-btn {
+    font-weight: 500;
+  }
+}
+
+.wrap {
+  margin: 2rem auto;
+  max-width: 1000px;
+  padding: 1rem;
+}
+
+.carrito-table {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  img {
+    width: 60px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-right: 12px;
+  }
+  .item {
+    display: flex;
+    align-items: center;
+  }
+  .info {
+    display: flex;
+    flex-direction: column;
+  }
+  .titulo {
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .stock {
+    color: gray;
+    font-size: 0.85rem;
+  }
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  input {
+    width: 60px;
+    text-align: center;
+  }
+}
+
+.totales {
+  margin-top: 2rem;
+  padding: 1rem 2rem;
+  border-radius: 12px;
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+
+  .grand {
+    font-size: 1.3rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+  }
+
+  .acciones {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
+.empty {
+  margin: 3rem auto;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 12px;
+  background: #fafafa;
+  .icon {
+    font-size: 4rem;
+    color: #9ca3af;
+  }
+  p {
+    font-size: 1.2rem;
+    margin: 1rem 0;
+  }
+}

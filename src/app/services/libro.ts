@@ -9,7 +9,7 @@ import { HttpClient } from '@angular/common/http';
 })
 export class LibroService {
   
-  private baseUrl="http://localhost:8080/api/libro";
+  private baseUrl="http://localhost:8080/libros";
   
   constructor(private http: HttpClient){}
 
@@ -26,8 +26,8 @@ findAll(): Observable<Libro[]>{
     return this.http.post<Libro>(this.baseUrl, libro);
   }
 
-  update(id: number, idCategoria: number, idAutor: number, libro: Libro) {
-  return this.http.put(`http://localhost:8080/api/libro/${id}?idCategoria=${idCategoria}&idAutor=${idAutor}`, libro);
+update(id: number, idCategoria: number, idAutor: number, libro: Libro): Observable<Libro> {
+  return this.http.put<Libro>(`${this.baseUrl}/${id}?idCategoria=${idCategoria}&idAutor=${idAutor}`, libro);
 }
 
   delete(id:number): Observable<void>{

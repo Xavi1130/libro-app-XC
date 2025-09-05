@@ -1,3 +1,4 @@
+
 import { Component, ElementRef, OnInit, TemplateRef, viewChild, ViewChild } from '@angular/core';
 import { Libro } from '../../model/libro.model';
 import { Autor } from '../../model/autor.model';
@@ -97,6 +98,7 @@ export class LibroComponent implements OnInit {
   }
 }
 
+
   delete(): void {
     Swal.fire({
       title: '¿Desea eliminar el libro?',
@@ -151,9 +153,12 @@ export class LibroComponent implements OnInit {
     this.dataSource.filter = filtro.trim().toLowerCase();
   }
 
-  nombreCompletoAutor(autor:Autor): string{
-    return `${autor.nombre} ${autor.apellido}`;
-  }
+nombreCompletoAutor(autor: Autor | null | undefined): string {
+  // Si autor es null o undefined, devuelve cadena vacía
+  if (!autor) return '';
+  // Devuelve nombre y apellido concatenados
+  return `${autor.nombre} ${autor.apellido}`;
+}
 
   abrirModal(libro?: Libro ):void{
     if(libro){
